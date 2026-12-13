@@ -10,11 +10,11 @@ Site vitrine frontend de Foca Business, consacré à la vente et à la distribut
 
 ## Publication
 
-Le workflow `.github/workflows/pages.yml` déploie le site sur GitHub Pages. Dans les paramètres du dépôt, vérifiez que **Settings → Pages → Build and deployment → Source** est réglé sur **GitHub Actions**. Le site sera disponible à l'adresse :
+Le workflow `.github/workflows/pages.yml` active GitHub Pages et déploie le site automatiquement. Une fois le premier déploiement terminé, le site sera disponible à l'adresse :
 
 <https://hawamadaniel0-art.github.io/foca-business-site/>
 
-Le premier déploiement peut prendre quelques minutes après l'activation.
+Le premier déploiement peut prendre quelques minutes.
 
 ## Contact affiché sur le site
 
